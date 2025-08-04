@@ -1,0 +1,8 @@
+#LKS-AdGuardHome-Blocklist
+#
+#
+freedomnetvpn.com
+always-protect24.com
+maxsecurityultimate.com
+eumobkepttor.com
+liderpdv.com
